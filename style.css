@@ -1,0 +1,169 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    color: #333;
+    background-color: #fff5f7;
+    overflow-x: hidden;
+}
+
+#loader {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: #ff4d88;
+    color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 10000;
+    transition: opacity 0.5s ease;
+}
+
+#hearts {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    z-index: -1;
+    pointer-events: none;
+}
+
+section {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 50px 20px;
+}
+
+.hero {
+    text-align: center;
+    background: linear-gradient(135deg, #ffafbd 0%, #ffc3a0 100%);
+    color: white;
+}
+
+.hero h1 {
+    font-family: 'Great Vibes', cursive;
+    font-size: 5rem;
+    margin-bottom: 10px;
+}
+
+.hero h2 {
+    font-size: 2.5rem;
+    font-weight: 600;
+}
+
+.hero p {
+    font-size: 1.5rem;
+    margin-top: 10px;
+    letter-spacing: 2px;
+}
+
+#surpriseBtn {
+    margin-top: 30px;
+    padding: 15px 30px;
+    font-size: 1.2rem;
+    background-color: #ff4d88;
+    color: white;
+    border: none;
+    border-radius: 50px;
+    cursor: pointer;
+    box-shadow: 0 5px 15px rgba(255, 77, 136, 0.4);
+    transition: transform 0.3s ease;
+}
+
+#surpriseBtn:hover {
+    transform: scale(1.1);
+}
+
+#letter {
+    background-color: #fff;
+}
+
+.card {
+    background: #fff;
+    padding: 40px;
+    border-radius: 20px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+    max-width: 600px;
+    text-align: center;
+    border: 1px solid #ffe0e6;
+}
+
+.card h2 {
+    font-family: 'Great Vibes', cursive;
+    color: #ff4d88;
+    font-size: 3rem;
+    margin-bottom: 20px;
+}
+
+.card p {
+    font-size: 1.1rem;
+    line-height: 1.8;
+    color: #555;
+    white-space: pre-line;
+}
+
+.card h3 {
+    margin-top: 30px;
+    font-family: 'Great Vibes', cursive;
+    font-size: 2rem;
+    color: #ff4d88;
+}
+
+#gallery {
+    background-color: #ffeff2;
+}
+
+#gallery h2 {
+    margin-bottom: 40px;
+    font-size: 2.5rem;
+    color: #ff4d88;
+}
+
+.photos {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+}
+
+.photos img {
+    width: 250px;
+    height: 300px;
+    object-fit: cover;
+    border-radius: 15px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+    transition: transform 0.3s ease;
+}
+
+.photos img:hover {
+    transform: translateY(-10px) rotate(3deg);
+}
+
+.final {
+    text-align: center;
+    background: #ff4d88;
+    color: white;
+}
+
+.final h1 {
+    font-family: 'Great Vibes', cursive;
+    font-size: 4rem;
+}
+
+.final p {
+    font-size: 1.2rem;
+    max-width: 500px;
+    margin-top: 20px;
+}
